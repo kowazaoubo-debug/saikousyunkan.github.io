@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Video Portfolio | 動画編集クリエイター</title>
+    <meta name="description" content="カラフルでポップな動画編集ポートフォリオサイトです。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <div class="logo">最高の瞬間</div>
+        <nav class="nav">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#works" class="nav-link">Works</a>
+            <a href="#contact" class="nav-btn">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section id="about" class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="title-wrapper">
+                <h1 class="hero-title reveal-text">
+                    <span class="highlight">最高の瞬間</span>
+                </h1>
+                <!-- ユーザー指定のキャラクター画像を配置（ファイル名やURLは適宜変更してください） -->
+                <img src="character.png.png" alt="Character" class="title-decor-img float-anim">
+            </div>
+            <p class="hero-subtitle fade-in">
+                あなたの最高の瞬間を届けたい<br>
+                動画編集、画像編集、各種SNSへの投稿までお任せください！
+            </p>
+            <a href="#works" class="btn btn-primary bounce">作品を見る</a>
+        </div>
+    </section>
+
+    <!-- 実績セクション -->
+    <section id="works" class="works">
+        <h2 class="section-title">My <span>Works</span></h2>
+
+        <!-- カテゴリ1: エンタメ系 -->
+        <div class="work-category">
+            <div class="category-header">
+                <h3 class="category-title">エンタメ系 YouTube動画</h3>
+                <p class="category-desc">テロップアニメーションとSEでテンポよく！</p>
+
+            </div>
+            <div class="slider-container">
+                <button class="slider-btn prev" aria-label="Previous">❮</button>
+                <div class="slider-track" data-category="ent">
+                    <!-- Work Item -->
+                    <div class="work-card">
+                        <div class="work-thumbnail youtube-placeholder" data-video-id="DCh-hRvJYKc">
+                            <img src="https://img.youtube.com/vi/DCh-hRvJYKc/hqdefault.jpg" alt="YouTube Thumbnail"
+                                draggable="false">
+                            <div class="play-btn">▶</div>
+                        </div>
+                        <div class="work-info">
+                            <h3>耐久企画</h3>
+                        </div>
+                    </div>
+                    <!-- Work Item -->
+                    <div class="work-card">
+                        <div class="work-thumbnail youtube-placeholder" data-video-id="OIBzoHS59kg">
+                            <img src="https://img.youtube.com/vi/OIBzoHS59kg/hqdefault.jpg" alt="YouTube Thumbnail"
+                                draggable="false">
+                            <div class="play-btn">▶</div>
+                        </div>
+                        <div class="work-info">
+                            <h3>ゲーム実況</h3>
+                        </div>
+                    </div>
+                    <!-- Work Item -->
+                    <div class="work-card">
+                        <div class="work-thumbnail youtube-placeholder" data-video-id="2QokJR3oTuo">
+                            <img src="https://img.youtube.com/vi/2QokJR3oTuo/hqdefault.jpg" alt="YouTube Thumbnail"
+                                draggable="false">
+                            <div class="play-btn">▶</div>
+                        </div>
+                        <div class="work-info">
+                            <h3>エンタメ系</h3>
+                        </div>
+                    </div>
+                    <!-- Work Item -->
+                    <div class="work-card">
+                        <div class="work-thumbnail youtube-placeholder" data-video-id="ZVZOlbzBjns">
+                            <img src="https://img.youtube.com/vi/ZVZOlbzBjns/hqdefault.jpg" alt="YouTube Thumbnail"
+                                draggable="false">
+                            <div class="play-btn">▶</div>
+                        </div>
+                        <div class="work-info">
+                            <h3>実写動画</h3>
+                        </div>
+                    </div>
+                    <!-- Work Item -->
+                    <div class="work-card">
+                        <div class="work-thumbnail youtube-placeholder" data-video-id="6O-AFpSLtvo">
+                            <img src="https://img.youtube.com/vi/6O-AFpSLtvo/hqdefault.jpg" alt="YouTube Thumbnail"
+                                draggable="false">
+                            <div class="play-btn">▶</div>
+                        </div>
+                        <div class="work-info">
+                            <h3>eスポーツチーム</h3>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn next" aria-label="Next">❯</button>
+                <div class="slider-dots"></div>
+            </div>
+        </div>
+
+        <!-- カテゴリ2: ショート動画 -->
+        <div class="work-category">
+            <div class="category-header">
+                <h3 class="category-title">縦型ショート動画 (TikTok / Shorts)</h3>
+                <p class="category-desc">開始2秒で惹きつけるダイナミックな編集。</p>
+
+            </div>
+            <div class="slider-container">
+                <button class="slider-btn prev" aria-label="Previous">❮</button>
+                <div class="slider-track" data-category="short">
+                    <!-- Work Item -->
+                    <div class="work-card">
+                        <div class="work-thumbnail youtube-placeholder" data-video-id="3PAeqN-Ones">
+                            <img src="https://img.youtube.com/vi/3PAeqN-Ones/hqdefault.jpg" alt="YouTube Thumbnail"
+                                draggable="false">
+                            <div class="play-btn">▶</div>
+                        </div>
+                        <div class="work-info">
+                            <h3>商品紹介</h3>
+                        </div>
+                    </div>
+                    <!-- Work Item -->
+                    <div class="work-card">
+                        <div class="work-thumbnail">
+                            <iframe src="https://www.tiktok.com/embed/v2/7600334400374574354" width="100%" height="100%"
+                                frameborder="0" allow="encrypted-media;" allowfullscreen
+                                style="position: absolute; top: 0; left: 0;"></iframe>
+                        </div>
+                        <div class="work-info">
+                            <h3>実写動画</h3>
+                        </div>
+                    </div>
+                    <!-- Work Item -->
+                    <div class="work-card">
+                        <div class="work-thumbnail youtube-placeholder" data-video-id="BbxUny9oYM4">
+                            <img src="https://img.youtube.com/vi/BbxUny9oYM4/hqdefault.jpg" alt="YouTube Thumbnail"
+                                draggable="false">
+                            <div class="play-btn">▶</div>
+                        </div>
+                        <div class="work-info">
+                            <h3>動画フレームの作成</h3>
+                        </div>
+                    </div>
+                    <!-- Work Item -->
+                    <div class="work-card">
+                        <div class="work-thumbnail youtube-placeholder" data-video-id="2ZmkLJfEBto">
+                            <img src="https://img.youtube.com/vi/2ZmkLJfEBto/hqdefault.jpg" alt="YouTube Thumbnail"
+                                draggable="false">
+                            <div class="play-btn">▶</div>
+                        </div>
+                        <div class="work-info">
+                            <h3>読み上げ動画</h3>
+                        </div>
+                    </div>
+                    <!-- Work Item -->
+                    <div class="work-card">
+                        <div class="work-thumbnail youtube-placeholder" data-video-id="QbuxhvsCSgg">
+                            <img src="https://img.youtube.com/vi/QbuxhvsCSgg/hqdefault.jpg" alt="YouTube Thumbnail"
+                                draggable="false">
+                            <div class="play-btn">▶</div>
+                        </div>
+                        <div class="work-info">
+                            <h3>ネタ系ショート</h3>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn next" aria-label="Next">❯</button>
+                <div class="slider-dots"></div>
+            </div>
+        </div>
+
+        <!-- カテゴリ3: サムネイル作成 -->
+        <div class="work-category">
+            <div class="category-header">
+                <h3 class="category-title">サムネイル作成</h3>
+                <p class="category-desc">クリック率を高めるポップで目を惹くデザイン。</p>
+
+            </div>
+            <div class="slider-container">
+                <button class="slider-btn prev" aria-label="Previous">❮</button>
+                <div class="slider-track" data-category="thumb">
+                    <!-- Work Item -->
+                    <div class="work-card">
+                        <div class="work-thumbnail">
+                            <img src="samune1.png" alt="サムネイル画像" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="work-info">
+                            <h3>ゲーム実況　耐久企画</h3>
+                        </div>
+                    </div>
+                    <!-- Work Item -->
+                    <div class="work-card">
+                        <div class="work-thumbnail">
+                            <img src="samune2.png" alt="サムネイル画像" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="work-info">
+                            <h3>生配信サムネイル</h3>
+                        </div>
+                    </div>
+                    <!-- Work Item -->
+                    <div class="work-card">
+                        <div class="work-thumbnail">
+                            <img src="samune3.png" alt="サムネイル画像" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="work-info">
+                            <h3>画像編集</h3>
+                        </div>
+                    </div>
+                    <!-- Work Item -->
+                    <div class="work-card">
+                        <div class="work-thumbnail">
+                            <img src="samune4.png" alt="サムネイル画像" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="work-info">
+                            <h3>企画動画サムネイル</h3>
+                        </div>
+                    </div>
+                    <!-- Work Item -->
+                    <div class="work-card">
+                        <div class="work-thumbnail">
+                            <img src="samune5.png" alt="サムネイル画像" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="work-info">
+                            <h3>解説系サムネイル</h3>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn next" aria-label="Next">❯</button>
+                <div class="slider-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer id="contact" class="footer">
+        <div class="footer-content">
+            <h2>Let's Create <span>Together!</span></h2>
+            <p>お仕事のご相談はお気軽にご連絡ください📩</p>
+            <div class="contact-links">
+                <a href="mailto:kowazaoubo@gmail.com" class="btn btn-secondary">✉️ kowazaoubo@gmail.com</a>
+                <a href="https://x.com/saikounosyunkan" target="_blank" rel="noopener noreferrer" class="btn btn-x">𝕏
+                    @saikounosyunkan</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 VideoPop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
